@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Minahil ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff6ec4,#7873f5);
+overflow:hidden;
+height:100vh;
+color:white;
+}
+
+.page{
+position:absolute;
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:20px;
+transition:1s;
+}
+
+.hidden{
+opacity:0;
+pointer-events:none;
+transform:scale(.9);
+}
+
+.glass{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 8px 30px rgba(0,0,0,.3);
+max-width:800px;
+width:90%;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.subtitle{
+font-size:1.2rem;
+margin-bottom:25px;
+}
+
+.btn{
+padding:14px 30px;
+border:none;
+border-radius:50px;
+font-size:1rem;
+cursor:pointer;
+background:white;
+color:#ff4da6;
+font-weight:700;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-120px);
+opacity:1;
+}
+}
+
+.gallery{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.gallery img{
+width:300px;
+height:400px;
+object-fit:cover;
+border-radius:20px;
+border:4px solid white;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.controls{
+margin-top:20px;
+display:flex;
+gap:15px;
+}
+
+.message-box{
+max-height:75vh;
+overflow-y:auto;
+text-align:left;
+line-height:1.8;
+font-size:1rem;
+padding-right:10px;
+}
+
+.message-box::-webkit-scrollbar{
+width:6px;
+}
+
+.message-box::-webkit-scrollbar-thumb{
+background:white;
+border-radius:20px;
+}
+
+.typewriter{
+border-right:3px solid white;
+white-space:pre-wrap;
+overflow:hidden;
+}
+
+.final{
+font-size:1.8rem;
+text-align:center;
+margin-top:20px;
+font-weight:bold;
+color:#fff;
+}
+
+</style>
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<!-- PAGE 1 -->
+
+<div class="page" id="page1">
+
+<div class="glass">
+
+<h1>🎂 Happy Birthday Minahil 🎂</h1>
+
+<p class="subtitle">
+A special surprise made just for my love🙈❤️
+</p>
+
+<button class="btn" onclick="showGallery()">
+Open Your Surprise 🎁
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page hidden" id="page2">
+
+<div class="glass gallery">
+
+<h1>📸 Beautiful Memories</h1>
+
+<img id="galleryImage" src="1.jpg">
+
+<div class="controls">
+<button class="btn" onclick="prevImage()">⬅</button>
+<button class="btn" onclick="nextImage()">➡</button>
+</div>
+
+<br>
+
+<button class="btn" onclick="showMessage()">
+Continue ❤️
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page hidden" id="page3">
+
+<div class="glass">
+
+<h1>💌 A Message For You</h1>
+
+<div class="message-box">
+<p id="typingText" class="typewriter"></p>
+</div>
+
+<div class="final">
+🎉 Happy Birthday Once Again my luvely girl 🙈 ❤️ 🎂
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+const images=[
+"image1.jpg",
+"image2.jpg",
+"image3.jpg",
+"image4.jpg"
+];
+
+let current=0;
+
+function nextImage(){
+current=(current+1)%images.length;
+document.getElementById("galleryImage").src=images[current];
+}
+
+function prevImage(){
+current=(current-1+images.length)%images.length;
+document.getElementById("galleryImage").src=images[current];
+}
+
+function showGallery(){
+document.getElementById("page1").classList.add("hidden");
+document.getElementById("page2").classList.remove("hidden");
+}
+
+function showMessage(){
+
+document.getElementById("page2").classList.add("hidden");
+document.getElementById("page3").classList.remove("hidden");
+
+const text=`Happy Birthday Minahil! 🎉🎂
+
+Aaj tumhara special day hai, is liye socha thora sa dil se bhi likh doon.
+
+Hamari dosti ka sab se funny part ye hai ke hum jitna maze karte hain, utna hi larte bhi hain. Kabhi kabhi to hafton tak baat bhi nahi karte, lekin phir bhi pata nahi kaise dobara sab normal ho jata hai.
+
+Free Fire mein tum meri kills chori karti rehti ho, mujhe tang karti rehti ho, aur phir bhi har match mein tumhare sath khelne ka maza alag hi hota hai. 😆
+
+Tumhari shararatein aur bakbak kabhi kabhi bohat irritate karti hain, lekin sach kahun to yehi cheezein hamari dosti ko interesting banati hain.
+
+Dua hai ke tumhari zindagi khushiyon, kamyabi aur hansi se bhari rahe. Allah tumhein hamesha khush rakhe aur tumhari har achi dua qabool ho.
+
+Happy Birthday to the prettiest troublemaker I know. ❤️🎂✨
+
+On your special day, I would like to wish you a very happy birthday and a wonderful year ahead. May this new chapter of your life bring you happiness, success, good health, and countless beautiful memories. You are a kind and amazing person, and I hope all your dreams and goals come true. May every day of your life be filled with positivity, laughter, and blessings.
+Thank you for being a part of my life and for all the memories we have shared. I truly appreciate our friendship and wish you nothing but the very best for the future. Enjoy your day to the fullest, make wonderful memories, and celebrate every moment.
+Wishing you a joyful birthday and a bright, successful future ahead. Happy Birthday once again! 🎉🎂🌷 💖
+
+Happy Birthday, Madam! 🎂❤️
+Aaj ka din thora special hai, kyun ke aaj us larki ka birthday hai jo meri kills chori karti hai, mujhe tang karti hai, aur phir bhi pata nahi kyun mujhe buri nahi lagti. 😏😂
+Sach kahun to hamari laraiyan, nok jhok aur Free Fire ke dramas hi hamari dosti ko itna interesting banate hain. Kabhi kabhi lagta hai tumhara favourite hobby mujhe tang karna hi hai, lekin phir bhi jab tum message na karo to sab kuch thora boring sa lagta hai. 🙈
+Is special din par dua hai ke tum hamesha khush raho, muskuraati raho, aur zindagi tumhein har woh khushi de jis ki tum haqdar ho. Aur haan, aaj ke din main tumhari kills chori karne wali aadat bhi maaf karta hoon... sirf aaj ke liye. 😌🎮
+Happy Birthday to the prettiest troublemaker I know. ❤️🎂✨
+Ab jaldi se cake kha lo aur mujhe bhi yaad rakhna, warna birthday ke baad phir se laraai shuru ho jayegi. 😂💕
+
+یہ بے خودی یہ لبوں کی ہنسی مبارک ہو
+تمہیں یہ سالگرہ کی خوشی مبارک ہو
+
+اللہ پاک آپ کو ہمیشہ خوش رکھے، کامیابی دے اور آپ کی ہر نیک خواہش پوری فرمائے۔ آمین ❤️
+
+Birthday is not enough 🌼(◉‿◉)❤️
+So I use to Urdu poitry for best wishes ***
+🌹👀 میری دعا ہے کہ خواہشوں کے سمندر کے ہر موتی،
+تیرا مقدر ہو... پھول چہرہ... پھول لہجے... تیرے سفر ہوں 🫂🌼✨
+Dear bestie happy birthday 🎈🎂🎁🎉 many many returns 🌷 of tha day 🫶 God bless uh
+I want to wish uh happy 🎉😊 always 💗
+keep smiling 😊 on your face and great 👍 successful person that way this post specially for uh..... 🌼👀🫶
+(◉• dear** *besti*•◉)❤️
+The birthday captions is short 🤭 but wish uh
+Everything 👻 that being happiness..... For & always 💗 we hope everyday
+Put a smile on your face 😊 and whatever uh wishes it's come true ........ ✨
+Keep smiling & shine bright 🌻 may the God bless uh 💖
+I'm so happy to have uh in my life as a
+"دوست"......🦋
+........**Happy birthday 🎉🎂🎈
+دیر ہو سکتی ہے یاد کرنے میں.... لیکن تمہیں بھول جاؤ یہ خیال دل سے نکال دینا...
+بھول بھی ہے بہت حسین... لیکن تم 🦋🫂🌹🫀🔐👀🫶 پھول سے بھی خوبصورت ہو...
+......Salgira Mubarak ho 🌸💫🍰🎂🍭🍫🍫💙
+Happy birthday 🎉 I use to again urdu poetry for best wishing....(❀ ♡‿♡)🤍
+Allah pak ap ko hamesha hasta muskurata rkhy ap aisy hi hasti rhain
+Muskuratay rahi phuloo ki trha 🌸👀
+Happy birthday 🎉
+Wishing may all yr dreams 🌸🫀 and wishes come true ❤️ wishing you a day
+That' is special In every days as uh are........👀🦋🫂 happy birthday 🎈🎂 my sweet friend 🎊🎈
+سالگرہ مبارک.... یستا رکھے رب تم کو.... رب دے لمبی زندگی تم کو....
+صرف خوشیاں ہی ملیں زندگی میں تم کو....
+happy birthday 🎈🥳 happy birthday 🎂
+I wish ur all wishes and dream come true ❤️
+دعا ہے اللہ پاک سے کہ وہ آپ کو ریت کے ذروں جاند 🌙 سورج ☀️ کی کرنوں....
+پانی کے قطروں سے بھی زیادہ خوشیاں عطا فرمائے....
+آمین.... یر خوشی نعمت عطا فرمائے....
+__ آمین یا رب العالمین __
+I hope all ur birthday 🎈 wishes come true 🎉🎂
+تم جیو ہزاروں سال یہی آرزو ہے دل کی
+.........once again happy birthday bestoooooo 🎈💝🥳
+
+Happy Birthday Once Again Minahil 🎉🎂💖`;
+
+let i=0;
+const speed=25;
+
+function typeWriter(){
+if(i<text.length){
+document.getElementById("typingText").innerHTML += text.charAt(i);
+i++;
+setTimeout(typeWriter,speed);
+}
+}
+
+typeWriter();
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.getElementById("hearts").appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
